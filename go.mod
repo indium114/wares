@@ -4,7 +4,7 @@ go 1.26.1
 
 require (
 	github.com/briandowns/spinner v1.23.2
-	github.com/charmbracelet/fang v1.0.0
+	github.com/charmbracelet/fang v1.0.1
 	github.com/fatih/color v1.19.0
 	github.com/goccy/go-yaml v1.19.2
 	github.com/gofrs/flock v0.13.2
