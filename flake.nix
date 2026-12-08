@@ -30,7 +30,7 @@
 
           src = self;
 
-          vendorHash = "sha256-sJJt8vTtDRLXBae+7y/P0alOnePQDrufwU5/jCuGC4o=";
+          vendorHash = "sha256-yj6ugvDrZW9UluBWsYahwqLyUVexbKzVIcyfkfs0Ri4=";
 
           subPackages = [ "." ];
           ldflags = [ "-s" "-w" "-X 'github.com/indium114/wares/cmd.Version=${version}'" ];
